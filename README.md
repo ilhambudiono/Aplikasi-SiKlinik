@@ -1,2 +1,2 @@
 # Aplikasi-SiKlinik
-Mini Proyek Aplikasi Web SiKlinik - Basis Data Lanjut
+Mini Project Aplikasi Web SiKlinik - Basis Data Lanjut
