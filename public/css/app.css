@@ -1,0 +1,8 @@
+.sidebar{min-height:calc(100vh - 56px);background:#f4f6f8}
+.sidebar .nav-link{color:#333;border-radius:6px}
+.sidebar .nav-link.active{background:#0d6efd;color:#fff}
+.avatar{width:56px;height:56px;border-radius:50%;background:#0d6efd;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+.timeline{border-left:3px solid #0d6efd;padding-left:16px}
+.timeline .item{margin-bottom:16px;position:relative}
+.timeline .item:before{content:"";position:absolute;left:-23px;top:6px;width:11px;height:11px;border-radius:50%;background:#0d6efd}
+@media print{.no-print{display:none!important}}
